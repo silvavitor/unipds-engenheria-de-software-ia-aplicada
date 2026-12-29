@@ -14,9 +14,9 @@ flowchart LR
     B --> C["checklist<br/>do evento"]
     C --> D{"curadoria<br/>do gerente"}
     D --> E["go ou no-go<br/>do evento"]
-    F["PR aberto"] --> G["Danger no CI<br/>(dangerfile)"]
-    G --> H["comentário no PR:<br/>fail trava o merge,<br/>warn só avisa"]
-    C -. "regra objetiva<br/>vira código" .-> G
+    F["PR aberto"] --> G["Danger no CI:<br/>regra objetiva<br/>vira código"]
+    G --> H["comentário<br/>no PR: fail<br/>trava o merge,<br/>warn só avisa"]
+    C -.-> G
 ```
 
 ## quando usar o prompt

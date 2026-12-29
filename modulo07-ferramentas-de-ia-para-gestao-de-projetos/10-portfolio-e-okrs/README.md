@@ -11,11 +11,11 @@ fecha o ciclo da disciplina: sai do output (o que foi entregue) pro outcome (o q
 ```mermaid
 flowchart LR
     A["OKRs<br/>do ciclo"] --> B{"parte A:<br/>passou na<br/>validação?"}
-    B -. não .-> A
-    B -- sim --> C["parte B:<br/>alinhar backlog"]
-    B -- sim --> D["parte C:<br/>scorecard de<br/>portfólio"]
-    C --> E["direto, indireto,<br/>não alinhado ou<br/>épico futuro"]
-    D --> F["verde, amarelo,<br/>vermelho"]
+    B -.-> R["falhou:<br/>reformular"] -.-> A
+    B --> C["parte B:<br/>alinhar<br/>backlog"]
+    B --> D["parte C:<br/>scorecard de<br/>portfólio"]
+    C --> E["direto,<br/>indireto,<br/>não alinhado,<br/>épico futuro"]
+    D --> F["verde,<br/>amarelo,<br/>vermelho"]
     E --> G{"decisão<br/>do gestor"}
     F --> G
 ```

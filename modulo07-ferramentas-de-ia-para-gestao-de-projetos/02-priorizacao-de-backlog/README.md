@@ -11,11 +11,11 @@ backlog de user stories + contexto de negócio vira ranking com RICE e WSJF, jus
 ```mermaid
 flowchart LR
     A["backlog de<br/>user stories"] --> B{"MoSCoW:<br/>entra no ciclo?"}
-    B -- não --> X["won't have:<br/>fica registrado"]
-    B -- sim --> C["backlog scorer<br/>(RICE + WSJF)"]
+    B -.-> X["não entra:<br/>won't have,<br/>fica registrado"]
+    B --> C["backlog scorer<br/>(RICE + WSJF)"]
     K["contexto: OKR,<br/>restrições,<br/>calibração"] --> C
     C --> D["ranking,<br/>justificativas<br/>e flags"]
-    D --> E["curadoria, depois<br/>ranking pro<br/>stakeholder"]
+    D --> E["curadoria,<br/>depois<br/>ranking pro<br/>stakeholder"]
 ```
 
 ## quando usar o prompt
